@@ -205,8 +205,7 @@ export default function Home() {
             className="my-14 flex max-w-6xl flex-col justify-start space-y-10"
           >
             <h2 className="py-16  pb-2 text-3xl font-light leading-normal tracking-tighter text-foreground xl:text-[40px]">
-              I&apos;m a Solution Architect / Quantitative Developer and a
-              Software Engineering student at FPT University in Da Nang,
+              I&apos;m a Solution Architect / Quantitative Developer in Da Nang,
               Vietnam. My main project is{" "}
               <Link
                 href="https://github.com/TNL293107/PQT"
@@ -395,8 +394,8 @@ export default function Home() {
               <span className="text-gradient clash-grotesk">together.</span>
             </h2>
             <p className="mt-1.5 text-base tracking-tight text-muted-foreground xl:text-lg">
-              I&apos;m open to internships and to talking through architecture,
-              quantitative research or data systems.
+              I&apos;m open to talking through architecture, quantitative
+              research or data systems.
             </p>
             <Link href={contact.href} passHref>
               <Button className="mt-6">Get in touch</Button>
