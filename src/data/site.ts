@@ -18,7 +18,7 @@ export const site = {
   github: "https://github.com/TNL293107",
   linkedin:
     "https://www.linkedin.com/in/tr%E1%BA%A7n-nh%E1%BA%A5t-long-a78122325/",
-  resume: "/resume/Tran-Nhat-Long-Backend-Data-Engineer.pdf",
+  resume: "/resume/Tran-Nhat-Long-CV.pdf",
 };
 
 /**
@@ -73,7 +73,6 @@ export const projects: Project[] = [
       "Checks what a CV claims against the candidate's actual code. I owned the Python AI service, the C# modules behind it and the deployment on Google Cloud.",
     stack: ["FastAPI", "Claude API", ".NET", "PostgreSQL", "GCP"],
     href: "https://github.com/TNL293107/CVerify-Forked",
-    live: "https://cverify.io.vn",
     image: {
       src: "/shots/CVerify1.png",
       alt: "CVerify landing page with the headline 'Hiring based on proof, not claims'",
