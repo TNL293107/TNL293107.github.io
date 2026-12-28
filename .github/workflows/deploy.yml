@@ -36,8 +36,11 @@ jobs:
       - run: npm run lint
       - run: npm run typecheck
       - run: npm run build
+        env:
+          # Optional repository variable. Unset, contact buttons open LinkedIn.
+          NEXT_PUBLIC_CONTACT_EMAIL: ${{ vars.CONTACT_EMAIL }}
 
-      # next.config.ts sets `output: "export"`, so the static site lands in out/.
+      # next.config.js sets `output: "export"`, so the static site lands in out/.
       # GitHub Pages would otherwise run the output through Jekyll, which strips
       # files and directories beginning with an underscore — including Next's
       # _next/ bundle directory.

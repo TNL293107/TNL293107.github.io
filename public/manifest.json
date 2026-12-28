@@ -1,0 +1,25 @@
+{
+  "theme_color": "#7B82FE",
+  "background_color": "#0A0A13",
+  "display": "standalone",
+  "orientation": "portrait",
+  "scope": "/",
+  "start_url": "/",
+  "name": "Trần Nhất Long",
+  "short_name": "TNL293107",
+  "description": "Solution Architect / Quantitative Developer",
+  "icons": [
+    {
+      "src": "/icon-192x192.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "any"
+    },
+    {
+      "src": "/icon-512x512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any"
+    }
+  ]
+}
